@@ -20,7 +20,8 @@ setup(
     tests_require=['pytest'],
     entry_points={
         'console_scripts': [
-            'camera_node = wrist_system_camera_custom.custom_camera_node:main'
+            'camera_node = wrist_system_camera_custom.custom_camera_node:main',
+            'decoder_node = wrist_system_camera_custom.decoder_node:main',
         ],
     },
 )
